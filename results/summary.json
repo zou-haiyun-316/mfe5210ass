@@ -1,0 +1,21 @@
+{
+  "symbol": "BTCUSDT",
+  "interval": "1d",
+  "bars": 500,
+  "date_range": "2024-12-08 to 2026-04-21",
+  "num_factors": 10,
+  "max_pairwise_correlation": 0.4239,
+  "average_sharpe": -0.1099,
+  "sharpe_per_factor": {
+    "Alpha01_Momentum": 0.6444,
+    "Alpha02_DayOfWeekSeasonality": -1.3652,
+    "Alpha03_VolumePriceDivergence": -0.0335,
+    "Alpha04_ReturnAutocorrelation": 0.2167,
+    "Alpha05_HurstExponent": -0.96,
+    "Alpha06_OvernightGap": 0.2532,
+    "Alpha07_HighLowRange": -0.3932,
+    "Alpha08_IntrabarPressure": -1.7427,
+    "Alpha09_AmihudIlliquidity": 0.594,
+    "Alpha10_VolRegime": 1.6875
+  }
+}

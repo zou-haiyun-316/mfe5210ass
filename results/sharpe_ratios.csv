@@ -1,0 +1,11 @@
+,Sharpe_Ratio
+Alpha01_Momentum,0.6444179816427527
+Alpha02_DayOfWeekSeasonality,-1.3651691776269548
+Alpha03_VolumePriceDivergence,-0.033538737841262226
+Alpha04_ReturnAutocorrelation,0.21669007095279286
+Alpha05_HurstExponent,-0.9600157021626604
+Alpha06_OvernightGap,0.2531585262013015
+Alpha07_HighLowRange,-0.3932385662316826
+Alpha08_IntrabarPressure,-1.7427236714001502
+Alpha09_AmihudIlliquidity,0.5939900144041347
+Alpha10_VolRegime,1.687491333302404
